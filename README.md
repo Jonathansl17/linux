@@ -116,6 +116,7 @@ _Generado automáticamente desde `linux-commands.txt`._
 | Comando | Descripción |
 |---|---|
 | `sudo -u postgres psql` | entrar la consola de psql como usuario postgres |
+| `sudo -u postgres createdb nombre_db` | crear una base de datos nueva como usuario postgres (ej. sudo -u postgres createdb restDB) |
 | `\l` | listar todas las bases de datos |
 | `\c data_base_name` | conectarse a una base de datos o cambiar de una a otra |
 | `\q` | retroceder o desconectarse de una base de datos |
